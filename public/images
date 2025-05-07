@@ -1,0 +1,5 @@
+- public/
+  - images/
+    - bp.jpg
+    <!-- ใช้ URL::asset() เพื่ออ้างอิงถึงไฟล์รูปภาพในโฟลเดอร์ public -->
+<img src="{{ URL::tickets('images/bp.jpg') }}" alt="รูปภาพตัวอย่าง">
